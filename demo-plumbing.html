@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Plumbing | Demo site</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1769aa;--aqua:#e3f1fb;--copper:#c0703a;--ink:#10263a;--mute:#4f6679;--d:"Bricolage Grotesque",Arial,sans-serif;--b:"Karla",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;font:1.08rem/1.6 var(--b);color:var(--ink);background:#fff}
+a{color:inherit}:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.wrap{width:min(1040px,100% - 2.5rem);margin-inline:auto}
+.demo{background:var(--copper);color:#fff;font-size:.9rem;font-weight:700;text-align:center;padding:.45rem 1rem}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1rem}
+.logo{font:800 1.4rem var(--d);text-decoration:none;color:var(--blue)}
+.call{font:800 1.1rem var(--d);text-decoration:none;color:var(--blue)}
+.hero{background:var(--aqua);padding-block:clamp(2.5rem,6vw,5rem);position:relative;overflow:hidden}
+.hero svg{position:absolute;right:-30px;bottom:-40px;width:min(420px,60%);opacity:.9}
+.hero .wrap{position:relative}
+h1{font:800 clamp(2.4rem,6vw,4.4rem)/1 var(--d);margin:0 0 1rem;color:var(--ink);max-width:12ch}
+.hero p{max-width:30ch;margin:0 0 1.5rem;color:var(--mute);font-size:1.2rem}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font:800 1.2rem var(--d);padding:.8rem 1.6rem;border-radius:12px;border-bottom:4px solid #0e4c7e}
+.btn:hover{background:#125a94}
+section{padding-block:clamp(2.2rem,5vw,3.8rem)}
+h2{font:800 clamp(1.8rem,3.6vw,2.6rem)/1.05 var(--d);margin:0 0 1.4rem}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.svc div{border:2px solid var(--aqua);border-radius:14px;padding:1.2rem 1.3rem}
+.svc h3{font:800 1.3rem var(--d);margin:0 0 .3rem;color:var(--blue)}.svc p{margin:0;color:var(--mute)}
+.emerg{background:var(--ink);color:#fff}
+.emerg .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem}
+.emerg h2{margin:0;color:#fff}.emerg p{margin:.3rem 0 0;color:#b9cbdb}
+.emerg .btn{background:var(--copper);border-bottom-color:#8f4f24}
+.emerg .btn:hover{background:#d17c43}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem}
+.info b{display:block;font:800 1.2rem var(--d);color:var(--blue)}
+footer{background:var(--aqua);padding-block:1.4rem;font-size:.92rem;color:var(--mute);text-align:center}
+</style>
+</head>
+<body>
+<div class="demo">Sample design. The name, phone, and details on this page are placeholders.</div>
+<header><div class="wrap"><a class="logo" href="#">Sample Plumbing</a><a class="call" href="tel:5551234567">(555) 123-4567</a></div></header>
+<div class="hero">
+<svg viewBox="0 0 200 240" aria-hidden="true"><path d="M100 10 C60 80 20 120 20 160 a80 80 0 0 0 160 0 C180 120 140 80 100 10Z" fill="#b9dcf5"/><path d="M70 150 a30 30 0 0 0 30 30" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>
+<div class="wrap"><h1>Leaks fixed. Drains cleared.</h1><p>Honest plumbing help for homes in your town.</p><a class="btn" href="tel:5551234567">Call for a plumber</a></div></div>
+<section><div class="wrap"><h2>How we can help</h2>
+<div class="svc">
+<div><h3>Leaks and repairs</h3><p>Faucets, pipes, toilets, and the drip you keep hearing at night.</p></div>
+<div><h3>Clogged drains</h3><p>Sinks, tubs, and main lines cleared and running.</p></div>
+<div><h3>Water heaters</h3><p>Repair or replace, tank or tankless.</p></div>
+<div><h3>New fixtures</h3><p>Install sinks, disposals, and shower upgrades.</p></div>
+</div></div></section>
+<section class="emerg"><div class="wrap"><div><h2>Burst pipe? Call now.</h2><p>Shut off the main valve, then give us a call.</p></div><a class="btn" href="tel:5551234567">(555) 123-4567</a></div></section>
+<section><div class="wrap"><div class="info">
+<div><b>Phone</b>(555) 123-4567</div><div><b>Hours</b>Mon to Sat, 7am to 6pm<br>Emergency calls anytime</div><div><b>Where</b>123 Main Street<br>Your Town, TN</div>
+</div></div></section>
+<footer>Sample Plumbing. Demo site made by Repline Online Digital Solutions.</footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Heating &amp; Air | Demo site</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ice:#e8f3f5;--teal:#0f4c5c;--ember:#e36414;--ink:#17323a;--mute:#52707a;--white:#fff;--d:"Fraunces",Georgia,serif;--b:"Figtree",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;font:1.05rem/1.65 var(--b);color:var(--ink);background:var(--white)}
+a{color:inherit}:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+.wrap{width:min(1060px,100% - 2.5rem);margin-inline:auto}
+.demo{background:var(--teal);color:#d7eef2;font-size:.9rem;text-align:center;padding:.45rem 1rem}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1rem}
+.logo{font:700 1.4rem var(--d);text-decoration:none;color:var(--teal)}
+.btn{display:inline-block;background:var(--ember);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.4rem;border-radius:999px}
+.btn:hover{background:#c9540a}
+.hero{background:linear-gradient(90deg,var(--ice) 50%,#fbe9dc 50%);padding-block:clamp(2.5rem,6vw,5rem)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+h1{font:700 clamp(2.3rem,5vw,3.8rem)/1.05 var(--d);margin:0 0 1rem;color:var(--teal)}
+.hero p{margin:0 0 1.5rem;max-width:32ch;color:var(--mute);font-size:1.15rem}
+.dial{justify-self:center;width:min(300px,100%)}
+h2{font:700 clamp(1.8rem,3.5vw,2.5rem)/1.1 var(--d);color:var(--teal);margin:0 0 1.4rem}
+section{padding-block:clamp(2.2rem,5vw,3.8rem)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.card{border-radius:18px;padding:1.6rem}
+.cool{background:var(--ice)}.heat{background:#fbe9dc}
+.card h3{font:700 1.6rem var(--d);margin:0 0 .4rem;color:var(--teal)}.card p{margin:0;color:var(--mute)}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.4rem;margin-top:2rem}
+.list b{display:block;font:700 1.2rem var(--d);color:var(--teal)}.list span{color:var(--mute)}
+.band{background:var(--teal);color:#fff;text-align:center}
+.band h2{color:#fff}.band p{margin:0 auto 1.4rem;max-width:40ch;color:#c9e3e8}
+footer{padding-block:1.4rem;font-size:.92rem;color:var(--mute);text-align:center}
+@media(max-width:760px){.hero{background:var(--ice)}.hero .wrap,.two{grid-template-columns:1fr}.dial{width:200px}}
+</style>
+</head>
+<body>
+<div class="demo">Sample design. The name, phone, and details on this page are placeholders.</div>
+<header><div class="wrap"><a class="logo" href="#">Sample Heating &amp; Air</a><a class="btn" href="tel:5551234567">(555) 123-4567</a></div></header>
+<div class="hero"><div class="wrap">
+<div><h1>Comfortable home, every season.</h1><p>Repair, replacement, and tune-ups for your heating and cooling.</p><a class="btn" href="tel:5551234567">Book a visit</a></div>
+<svg class="dial" viewBox="0 0 200 200" role="img" aria-label="Temperature dial">
+<circle cx="100" cy="100" r="90" fill="#fff" stroke="#0f4c5c" stroke-width="6"/>
+<path d="M30 140 A80 80 0 0 1 100 20" fill="none" stroke="#5aa9bd" stroke-width="12" stroke-linecap="round"/>
+<path d="M100 20 A80 80 0 0 1 170 140" fill="none" stroke="#e36414" stroke-width="12" stroke-linecap="round"/>
+<line x1="100" y1="100" x2="138" y2="62" stroke="#0f4c5c" stroke-width="7" stroke-linecap="round"/>
+<circle cx="100" cy="100" r="9" fill="#0f4c5c"/>
+<text x="100" y="160" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="30" fill="#0f4c5c">72&deg;</text></svg>
+</div></div>
+<section><div class="wrap"><h2>Cool in summer. Warm in winter.</h2>
+<div class="two">
+<div class="card cool"><h3>Air conditioning</h3><p>Repairs, new installs, and seasonal tune-ups to keep the house cool.</p></div>
+<div class="card heat"><h3>Heating</h3><p>Furnace and heat pump service so you&rsquo;re never cold on a January morning.</p></div>
+</div>
+<div class="list">
+<div><b>Free estimates</b><span>On replacements and new systems.</span></div>
+<div><b>Clear pricing</b><span>You know the cost before work starts.</span></div>
+<div><b>Same-week visits</b><span>Call early and we&rsquo;ll fit you in.</span></div>
+</div></div></section>
+<section class="band"><div class="wrap"><h2>System acting up?</h2><p>Call and tell us what you&rsquo;re noticing. We&rsquo;ll take it from there.</p><a class="btn" href="tel:5551234567">Call (555) 123-4567</a></div></section>
+<footer>Sample Heating &amp; Air, 123 Main Street, Your Town, TN. Demo site made by Repline Online Digital Solutions.</footer>
+</body>
+</html>

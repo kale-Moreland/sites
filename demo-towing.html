@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Towing Co. | Demo site</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213d;--amber:#f2b705;--paper:#f6f7f9;--ink:#1a2233;--mute:#5b6577;--line:#d9dde5;--d:"Archivo Narrow","Arial Narrow",Arial,sans-serif;--b:"Work Sans",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;font:1.05rem/1.6 var(--b);color:var(--ink);background:var(--paper)}
+a{color:inherit}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+.demo{background:var(--amber);color:var(--navy);font-size:.9rem;font-weight:600;text-align:center;padding:.45rem 1rem}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1rem}
+.logo{font:700 1.7rem var(--d);text-decoration:none;color:var(--navy)}
+.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;padding:.7rem 1.3rem;border-radius:6px}
+.btn:hover{background:#0c1530}
+.hero{background:var(--navy);color:#fff;padding-block:clamp(2.5rem,7vw,5.5rem);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:min(34%,320px);background:repeating-linear-gradient(135deg,var(--amber) 0 26px,var(--navy) 26px 52px);opacity:.95}
+.hero .wrap{position:relative;z-index:1}
+h1{font:700 clamp(2.8rem,7vw,5.4rem)/.95 var(--d);margin:0 0 1rem;max-width:11ch}
+.hero p{font-size:1.2rem;max-width:34ch;margin:0 0 1.6rem;color:#d4daea}
+.hero .btn{background:var(--amber);color:var(--navy);font:700 1.5rem var(--d);padding:.8rem 1.6rem}
+.hero .btn:hover{background:#ffd23d}
+section{padding-block:clamp(2.2rem,5vw,4rem)}
+h2{font:700 clamp(2rem,4vw,2.8rem)/1 var(--d);margin:0 0 1.5rem;color:var(--navy)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.svc div{border-left:6px solid var(--amber);padding:.2rem 0 .2rem 1rem}
+.svc h3{font:700 1.5rem var(--d);margin:0 0 .3rem;color:var(--navy)}.svc p{margin:0;color:var(--mute)}
+.steps{background:#fff;border-block:1px solid var(--line)}
+ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;counter-reset:s}
+ol li{counter-increment:s}ol li::before{content:counter(s);display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--navy);color:var(--amber);font:700 1.3rem var(--d);margin-bottom:.6rem}
+ol b{font:700 1.4rem var(--d);display:block;color:var(--navy)}ol span{color:var(--mute)}
+.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.contact b{display:block;font:700 1.3rem var(--d);color:var(--navy)}
+footer{background:var(--navy);color:#b9c2d8;padding-block:1.4rem;font-size:.92rem}
+@media(max-width:700px){.hero::after{width:14px;opacity:1}}
+</style>
+</head>
+<body>
+<div class="demo">Sample design. The name, phone, and details on this page are placeholders.</div>
+<header><div class="wrap"><a class="logo" href="#">Sample Towing Co.</a><a class="btn" href="tel:5551234567">(555) 123-4567</a></div></header>
+<div class="hero"><div class="wrap">
+<h1>Stuck? We&rsquo;ll tow you.</h1>
+<p>Fast, friendly towing for your town. One call and a truck is on the way.</p>
+<a class="btn" href="tel:5551234567">Call (555) 123-4567</a>
+</div></div>
+<section><div class="wrap"><h2>What we do</h2>
+<div class="svc">
+<div><h3>Flatbed towing</h3><p>Cars, SUVs, and trucks moved safely to the shop or your driveway.</p></div>
+<div><h3>Accident recovery</h3><p>We clear the scene and get your vehicle off the road.</p></div>
+<div><h3>Roadside help</h3><p>Dead battery, flat tire, or locked out. We can help.</p></div>
+<div><h3>Motorcycles</h3><p>Careful loading and strapping for bikes of any size.</p></div>
+</div></div></section>
+<section class="steps"><div class="wrap"><h2>How it works</h2>
+<ol><li><b>You call</b><span>Tell us where you are and what happened.</span></li>
+<li><b>We come to you</b><span>We give you a time and head your way.</span></li>
+<li><b>You&rsquo;re moving again</b><span>We drop your vehicle where you need it.</span></li></ol>
+</div></section>
+<section class="contact"><div class="wrap">
+<div><b>Phone</b>(555) 123-4567</div><div><b>Hours</b>Open 24 hours</div><div><b>Where</b>123 Main Street<br>Your Town, TN</div>
+</div></section>
+<footer><div class="wrap">Sample Towing Co. Demo site made by Repline Online Digital Solutions.</div></footer>
+</body>
+</html>
